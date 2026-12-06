@@ -1,8 +1,3 @@
 <p align="center"> <img src="assets/neural-banner.svg" width="100%" alt="Prashant Gautam, AI/ML Engineering, Deep Learning, Applied Research"> </p> <p align="center"> <a href="https://github.com/prashantprithak"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=4FE3D4&background=0B1220&center=true&vCenter=true&width=640&height=48&lines=model.fit(curiosity)%3B;Understanding+complexity.+Creating+simplicity.;Neural+digital+twins+%7C+Scientific+ML+%7C+Edge+AI;Open+to+AI%2FML+engineering+roles" alt="Typing animation"> </a> </p> <p align="center"> <a href="https://www.linkedin.com/in/gautamprashant/"><img src="https://img.shields.io/badge/LinkedIn-connect-0e5a63?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="mailto:prashantga44@gmail.com"><img src="https://img.shields.io/badge/Email-contact-0e5a63?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a> </p>
-python
-class Prashant:
-    focus  = ["Deep Learning", "Scientific ML", "Edge AI", "NLP"]
-    stack  = ["PyTorch", "TensorFlow", "scikit-learn", "Hugging Face"]
-    based  = "Pisa, Italy"
-    status = "MSc thesis in progress | open to AI/ML roles"
+
 <p align="center"> <img src="assets/tech-stack.svg" width="100%" alt="Tech stack: Python, C++, Java, Kotlin, JavaScript, PHP, PyTorch, TensorFlow, scikit-learn, Hugging Face, pandas, MATLAB, Flask, Node.js, React, Docker, Linux, Git, PostgreSQL, MySQL, MongoDB, Redis, Raspberry Pi, Android Studio"> </p> <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=80&color=0:0c3a43,100:08111c&section=footer" alt="">
